@@ -1,5 +1,5 @@
 import type { Hono } from 'hono';
-import { searchSong } from '../modules/search';
+import { searchSong, searchSongPC } from '../modules/search';
 import { searchPlaylist } from '../modules/search_playlist'
 import { searchAlbum } from '../modules/search_album';
 import { searchSinger } from '../modules/search_singer';
@@ -14,6 +14,7 @@ import { searchTicket } from '../modules/search_ticket';
 import { getSearchSingerTab } from '../modules/search_singerTab';
 import { getSearchSingerTabList } from '../modules/search_singerTab_list';
 import { searchLrc } from '../modules/search_lrc';
+import { searchLongAudio } from '../modules/search_long';
 
 
 export default function (app: Hono) {
@@ -114,6 +115,21 @@ export default function (app: Hono) {
         const text = c.req.query('text') ?? '';
         const page = c.req.query('page') ?? 1;
         const data = await searchLrc(text, Number(page));
+        return c.json({ success: true, ...data });
+    });
+
+    app.get('/search/longAudio', async (c) => {
+        const text = c.req.query('text') ?? '';
+        const page = c.req.query('page') ?? 1;
+        const data = await searchLongAudio(text, Number(page));
+        return c.json({ success: true, ...data });
+    });
+
+    app.get('/search/pc', async (c) => {
+        const text = c.req.query('text') ?? '';
+        const page = c.req.query('page') ?? 1;
+        const size = c.req.query('size') ?? 10;
+        const data = await searchSongPC(text, Number(page), Number(size));
         return c.json({ success: true, ...data });
     });
 }

@@ -2,7 +2,7 @@
  * modules 子目录统一入口
  * 汇总导出所有 API 函数
  */
-export { searchSong } from '../modules/search';
+export { searchSong, searchSongPC } from '../modules/search';
 export { searchPlaylist } from '../modules/search_playlist'
 export { searchAlbum } from '../modules/search_album';
 export { searchSinger } from '../modules/search_singer';
@@ -13,6 +13,7 @@ export { searchMv } from '../modules/search_mv';
 export { searchSuggest } from '../modules/search_suggest';
 export { searchCrbt } from '../modules/search_crbt';
 export { searchVrbt } from '../modules/search_vrbt';
+export { searchLongAudio } from '../modules/search_long';
 export { searchTicket } from '../modules/search_ticket';
 export { getSearchSingerTab } from '../modules/search_singerTab';
 export { getSearchSingerTabList } from '../modules/search_singerTab_list';
