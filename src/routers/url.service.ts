@@ -18,13 +18,14 @@ export default function (app: Hono) {
 
     app.get('/url/v1', async (c) => {
         const contentId = c.req.query('contentId') || '';
+        const songId = c.req.query('songId') || '';
         const copyrightId = c.req.query('copyrightId') || '';
         let resourceType = c.req.query('resourceType') || '2';
         const resourceName = c.req.query('resourceName') || 'song';
         if(resourceName !== '')
             resourceType = resourceName === 'rbt' ? '0' : '2';
         const toneFlag = c.req.query('toneFlag') || 'PQ';
-        const data = await getUrlV1(contentId, copyrightId, toneFlag, resourceType);
+        const data = await getUrlV1({ contentId, songId, copyrightId, toneFlag, resourceType });
         if(c.req.query('302') !== undefined)
             return c.redirect(data?.data?.url || '', 302);
         return c.json({ success: true, ...data });
@@ -43,9 +44,10 @@ export default function (app: Hono) {
 
     app.get('/url/h5v2.4', async (c) => {
         const contentId = c.req.query('contentId') || '';
+        const songId = c.req.query('songId') || '';
         const copyrightId = c.req.query('copyrightId') || '';
         const toneFlag = c.req.query('toneFlag') || 'PQ';
-        const data = await getUrlH5V24(contentId, copyrightId, toneFlag);
+        const data = await getUrlH5V24({ contentId, songId, copyrightId, toneFlag });
 
         // 是否自动存储 URL 到数据库
         const AUTO_STORE_URL = env<{ AUTO_STORE_URL: string }>(c).AUTO_STORE_URL === 'true';
