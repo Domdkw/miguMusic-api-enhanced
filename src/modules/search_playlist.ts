@@ -13,5 +13,11 @@ interface SearchPlaylist extends PlaylistInfo {
 export type SearchPlaylistResponse = ApiResponse<SearchResultData<{ musicList: SearchPlaylist }>>;
 
 export const searchPlaylist = async (text: string, page: number = 1, typeOrder: number = 0): Promise<SearchPlaylistResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/search/music-list/v1.0?pageNo=${page}&text=${text}&typeOrder=${typeOrder}`);
+    return await h5fetch('https://app.c.nf.migu.cn/bmw/search/music-list/v1.0', {
+        params: {
+            pageNo: page,
+            text,
+            typeOrder,
+        }
+    });
 };

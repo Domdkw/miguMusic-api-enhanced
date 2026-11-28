@@ -84,6 +84,12 @@ app.use(
     memCache({
         max: 100,
         ttl: CACHE_SECONDS * 1000,
+        key: (c) => {
+            const timestamp = c.req.query('_t')
+            if(timestamp !== undefined)
+                return null;
+            return c.req.url;
+        },
     })
 );
 

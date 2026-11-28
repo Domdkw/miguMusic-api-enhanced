@@ -73,9 +73,9 @@ const client: MiguClient = createClient();
 
 </details>
 
-### 类型检查
+### 注意事项
 
-项目包含完整的类型声明文件，安装后会自动获得类型支持。
+?> 此项目后端使用的是axios库，请勿二次编码查询参数(encodeURIComponent)。否则会导致响应不匹配。
 
 ## 下一步
 

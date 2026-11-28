@@ -16,7 +16,7 @@ export const addUserCollect = async (pacmtoken: string, type: string, contentId:
             outOPType: "03",
             outResourceType: "2021",
             outResourceId: contentId,
-            outResourceName: encodeURIComponent(title || ''),
+            outResourceName: title || '',
         };
     } else if (type === 'comment') {
         jsonParams = {
@@ -24,14 +24,14 @@ export const addUserCollect = async (pacmtoken: string, type: string, contentId:
             outResourceType: "3002",
             outOwner: userId,
             outResourceId: contentId,
-            outResourceName: "%E8%AF%84%E8%AE%BA", //=评论
+            outResourceName: "评论",
         };
     } else if (type === 'album') {
         jsonParams = {
             outOPType: "03",
             outResourceType: "2003",
             outResourceId: contentId,
-            outResourceName: encodeURIComponent(title || ''),
+            outResourceName: title || '',
         };
     } else {
         return {success: false,err:'未知type类型 -playlist或comment或album'};

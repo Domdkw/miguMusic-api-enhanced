@@ -17,7 +17,7 @@ export const loginNP = {
      * @param password 密码
      * @returns 登录成功后的 pacmtoken
      */
-    async authn(username: string, password: string): Promise<object | { error: string }> {
+    async authn(username: string, password: string): Promise<Record<string, any> | { error: string }> {
         const { RSAKey } = await import('../utils/rsalib');
         const { getPublicKey } = await import('../utils/publicKey');
         

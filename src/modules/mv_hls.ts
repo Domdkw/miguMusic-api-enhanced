@@ -19,11 +19,17 @@ export const getMvHls = async (
     format: string = '050012',
     needHttps: boolean = true,
 ) => {
-    url = encodeURIComponent(url);
     return await h5fetch(
-        `https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/mvplayinfo.do?format=${format}&mvContentId=${mvContentId}&mvCopyrightId=${mvCopyrightId}&needHttps=${needHttps}&size=${size}&url=${url}`
-    ,{
+        'https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/mvplayinfo.do', {
         method: 'GET',
+        params: {
+            format,
+            mvContentId,
+            mvCopyrightId,
+            needHttps,
+            size,
+            url,
+        },
         headers: {
             'Channel': '014021I',
         },
