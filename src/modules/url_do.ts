@@ -21,5 +21,5 @@ export const getListenDoUrl = async (contentId: string, toneFlag: string|undefin
                 "channel": "0"
             }
         }
-    ).catch(err => err.response).then(res => res?.headers?.location?.split('?')[0] ?? '');
+    ).catch(err => err.response).then(res => res?.headers?.location ?? '');
 };
