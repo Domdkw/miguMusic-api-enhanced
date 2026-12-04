@@ -11,7 +11,8 @@ export const toneUrl = {
     'ZQ32': e('歌曲下载/wav_32bit'),
     'Z3D': e('歌曲下载/wav_3d'), //android 3D
     'I3D': e('歌曲下载/alac_3d'), //ios 3D
-    '3D60': e('歌曲下载/wav_3d_60s') //3D 60s 试听
+    '3D60': e('歌曲下载/wav_3d_60s'), //3D 60s 试听
+    'CRBT': e('彩铃/6_mp3-128kbps'), // 音频彩铃片段
 }
 const toneUrlList = Object.entries(toneUrl)
 
@@ -20,7 +21,7 @@ export const qualityList = Object.keys(toneUrl) as (keyof typeof toneUrl)[];
 export type Quality = (typeof qualityList)[number];
 
 export const toneFormat = {
-    'LQ':'.mp3', 'PQ': '.mp3', 'HQ': '.mp3',
+    'LQ':'.mp3', 'PQ': '.mp3', 'HQ': '.mp3', 'CRBT': '.mp3',
     'SQ': '.flac', 'ZQ24': '.flac',
     'ZQ32': '.wav', 'Z3D': '.wav', 'I3D': '.m4a', '3D60': '.wav'
 }
