@@ -131,4 +131,4 @@ export { getUserLikeList } from '../modules/user_like_list';
 export { addEpicComment } from '../modules/comment_epic_add';
 export { deleteEpicComment } from '../modules/comment_epic_del';
 export { getSongIds } from '../modules/song_ids';
-export { getRedirectUrl } from '../modules/url_redirect';
+export { getListenDoUrl } from '../modules/url_do';

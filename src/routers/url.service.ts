@@ -3,7 +3,7 @@ import { getUrlV1 } from '../modules/url_v1';
 import { getUrlV2 } from '../modules/url_v2';
 import { getUrlH5V24 } from '../modules/url_h5v2.4';
 import { getDLUrlV1 } from '../modules/url_dl_v1';
-import { getRedirectUrl } from '../modules/url_redirect';
+import { getListenDoUrl } from '../modules/url_do';
 
 import { saveUrlToDB, getUrlFromDB } from '../middleware/urlSaver';
 import { env } from 'hono/adapter';
@@ -18,11 +18,14 @@ export default function (app: Hono) {
     });
 
     app.get('/url/302', async (c) => {
-        return c.redirect(await getRedirectUrl(
+        const url = await getListenDoUrl(
             c.req.query('contentId') || '',
             c.req.query('toneFlag') || 'PQ',
             c.req.query('resourceType') || '2'
-        ), 302);
+        )
+        if(c.req.query('302') !== undefined)
+            return c.redirect(url, 302);
+        return c.json({ success: true, data: { url }});
     });
 
     app.get('/url/v1', async (c) => {

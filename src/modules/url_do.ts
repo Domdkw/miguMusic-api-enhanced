@@ -7,7 +7,7 @@ import { _fetch } from "../utils/h5fetch";
  * @param resourceType 资源类型
  * @returns 重定向URL
  */
-export const getRedirectUrl = async (contentId: string, toneFlag: string|undefined = 'PQ', resourceType: string = '2') => {
+export const getListenDoUrl = async (contentId: string, toneFlag: string|undefined = 'PQ', resourceType: string = '2'): Promise<string> => {
     return await _fetch(
         'https://app.pd.nf.migu.cn/MIGUM2.0/v1.0/content/sub/listenSong.do'
         ,{
