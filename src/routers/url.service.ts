@@ -17,7 +17,7 @@ export default function (app: Hono) {
         )) });
     });
 
-    app.get('/url/302', async (c) => {
+    app.get('/url/do', async (c) => {
         const url = await getListenDoUrl(
             c.req.query('contentId') || '',
             c.req.query('toneFlag') || 'PQ',
