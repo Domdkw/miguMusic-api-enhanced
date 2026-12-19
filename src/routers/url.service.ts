@@ -21,7 +21,9 @@ export default function (app: Hono) {
         const url = await getListenDoUrl(
             c.req.query('contentId') || '',
             c.req.query('toneFlag') || 'PQ',
-            c.req.query('resourceType') || '2'
+            c.req.query('resourceType') || '2',
+            c.req.query('copyrightId') ?? '0',
+            c.req.query('requestResType') || '2'
         )
         if(c.req.query('302') !== undefined)
             return c.redirect(url, 302);

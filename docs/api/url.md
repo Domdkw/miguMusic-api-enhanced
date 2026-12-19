@@ -25,6 +25,29 @@ npm包版本 >= 2.28.3 listen接口不支持音质转换，仅返回传入的音
 
 ---
 
+## 播放地址 do
+
+**接口地址**: `/url/do`  
+**导出函数**: `getListenDoUrl`
+
+### 参数说明
+
+| 参数名 | 类型 | 必填 | 说明 | 示例 |
+| ------- | ------ | ------ | ------ | ------ |
+| contentId | string | 是 | Content ID | 600929000003297424 |
+| toneFlag | string | 否 | 音质标识（默认 PQ） | PQ |
+| resourceType | string | 否 | 资源类型，默认值为 2（歌曲），可选值：2（歌曲）、0（彩铃）、1（振铃） | 2 |
+| copyrightId | string | 否 | Copyright ID | 6005974GS6W |
+| requestResType | string | 否 | 使用此资源类型请求，并且进行url转换，默认值为 2（歌曲），可选值：2（歌曲）、0（彩铃）、1（振铃） | 0 |
+
+### 请求示例
+
+```
+/url/do?contentId=600929000001520011&resourceType=2&copyrightId=6005974GS6W&toneFlag=HQ&requestResType=0
+```
+
+---
+
 ## 播放地址 v1
 
 **接口地址**: `/url/v1`  

@@ -7,6 +7,7 @@ export const toneUrl = {
     'PQ': e('标清高清/MP3_128_16_Stero'),
     'HQ': e('标清高清/MP3_320_16_Stero'),
     'SQ': e('歌曲下载/flac'),
+    'ISQ': e('歌曲下载/alac'),
     'ZQ24': e('歌曲下载/flac_24bit'),
     'ZQ32': e('歌曲下载/wav_32bit'),
     'Z3D': e('歌曲下载/wav_3d'), //android 3D
@@ -23,8 +24,9 @@ export type Quality = (typeof qualityList)[number];
 
 export const toneFormat = {
     'LQ':'.mp3', 'PQ': '.mp3', 'HQ': '.mp3', 'CRBT': '.mp3', 'RING': '.mp3',
-    'SQ': '.flac', 'ZQ24': '.flac',
-    'ZQ32': '.wav', 'Z3D': '.wav', 'I3D': '.m4a', '3D60': '.wav'
+    'SQ': '.flac', 'ISQ': '.m4a',
+    'ZQ24': '.flac', 'ZQ32': '.wav',
+    'Z3D': '.wav', 'I3D': '.m4a', '3D60': '.wav'
 }
 
 export function isQuality(quality: string | undefined): quality is Quality {
