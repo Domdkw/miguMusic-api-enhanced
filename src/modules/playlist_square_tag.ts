@@ -30,7 +30,7 @@ export const getSquareTag = async (needMoreTag: boolean = true): Promise<SquareT
     if (!needMoreTag) {
         return baseTag;
     }
-    const moreTag = await h5fetch(`https://app.c.nf.migu.cn/pc/v1.0/template/musiclistplaza-taglist/release`);
+    const moreTag = await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/v1.0/template/musiclistplaza-taglist/release`);
     baseTag.data.moreTag = moreTag.data.map((item: Record<string, any>) => {
         const title = item?.header?.title;
         const tagList = item?.content.map((it: Record<string, any>) => ({
