@@ -22,11 +22,11 @@ interface SquareTagData {
 export type SquareTagResponse = ApiResponse<SquareTagData>;
 
 /**
- * 网页v5 歌单广场所有标签
+ * 歌单广场所有标签
  * @returns
  */
 export const getSquareTag = async (needMoreTag: boolean = true): Promise<SquareTagResponse> => {
-    const baseTag = await h5fetch(`https://app.c.nf.migu.cn/pc/bmw/playlist-square/tab/v1.0`);
+    const baseTag = await h5fetch(`https://app.c.nf.migu.cn/bmw/playlist-square/tab/v1.0`);
     if (!needMoreTag) {
         return baseTag;
     }
