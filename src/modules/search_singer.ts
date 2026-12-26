@@ -44,5 +44,5 @@ export const searchSinger = async (text: string, page: number = 1): Promise<Sear
     });
 };
 export const searchSingerPC = async (text: string): Promise<ApiResponse<any>> => {
-    return await h5fetch(`https://app.u.nf.migu.cn/pc/resource/search/singer/v1.0?text=${text}`);
+    return await h5fetch(`u_p/resource/search/singer/v1.0?text=${text}`);
 };

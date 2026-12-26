@@ -49,5 +49,5 @@ export const searchAlbum = async (text: string, page: number = 1, typeOrder: num
     return await h5fetch(`c_b/search/album/v1.0?pageNo=${page}&text=${text}&typeOrder=${typeOrder}`);
 };
 export const searchAlbumPC = async (text: string, page: number = 1): Promise<ApiResponse<any>> => {
-    return await h5fetch(`https://app.u.nf.migu.cn/pc/bmw/album/search/v1.0?text=${text}&pageNo=${page}`);
+    return await h5fetch(`u_p_b/album/search/v1.0?text=${text}&pageNo=${page}`);
 };
