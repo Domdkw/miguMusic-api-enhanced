@@ -4,8 +4,8 @@
  */
 export { searchSong, searchSongPC } from '../modules/search';
 export { searchPlaylist } from '../modules/search_playlist'
-export { searchAlbum } from '../modules/search_album';
-export { searchSinger } from '../modules/search_singer';
+export { searchAlbum, searchAlbumPC } from '../modules/search_album';
+export { searchSinger, searchSingerPC } from '../modules/search_singer';
 export { searchConcert } from '../modules/search_concert';
 export { getSearchHot } from '../modules/search_hot';
 export { getSearchDefault } from '../modules/search_default';

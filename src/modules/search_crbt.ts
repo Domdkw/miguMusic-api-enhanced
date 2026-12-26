@@ -46,7 +46,7 @@ export const searchCrbt = async (text: string, page: number = 1): Promise<Search
     const res = await h5fetch('c_21/content/tone_search_all.do',
         {
             params: {
-                pageNo: page ?? 1,
+                pageNo: page,
                 text: text,
             }
         }
