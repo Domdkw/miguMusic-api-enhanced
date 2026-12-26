@@ -132,3 +132,4 @@ export { addEpicComment } from '../modules/comment_epic_add';
 export { deleteEpicComment } from '../modules/comment_epic_del';
 export { getSongIds } from '../modules/song_ids';
 export { getListenDoUrl } from '../modules/url_do';
+export { getUserCuratedPlaylist } from '../modules/user_playlistCurated';
