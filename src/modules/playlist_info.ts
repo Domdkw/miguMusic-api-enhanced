@@ -5,5 +5,5 @@ import type { PlaylistInfo } from '../types/playlist';
 export type PlaylistInfoResponse = ApiResponse<PlaylistInfo>;
 
 export const getPlaylistInfo = async (playlistId: string): Promise<PlaylistInfoResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/playlist/v2.0?playlistId=${playlistId}`);
+    return await h5fetch(`c/resource/playlist/v2.0?playlistId=${playlistId}`);
 };

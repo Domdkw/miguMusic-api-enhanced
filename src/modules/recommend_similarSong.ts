@@ -6,7 +6,7 @@ import { getDeviceId } from '../utils/device'
  * @param contentId 歌曲ID
  */
 export const getSimilarSongRecommend = async (contentId: string = '') => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/recommend-song/similar/v1.0?contentId=${contentId}`
+    return await h5fetch(`c_b/recommend-song/similar/v1.0?contentId=${contentId}`
         ,{
             method: 'GET',
             headers: {

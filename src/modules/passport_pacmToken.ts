@@ -15,7 +15,7 @@ export const getPacmToken = async (
     activityId: string = 'MUSIC-WWW'
 ) => {
     const { data, cookies } = await ckfetch(
-        `https://c.musicapp.migu.cn/user/h5/token-validate/v3.0?token=${token}&type=${type}&sourceId=${sourceId}&activityId=${activityId}`,
+        `c_u/h5/token-validate/v3.0?token=${token}&type=${type}&sourceId=${sourceId}&activityId=${activityId}`,
         {
             cookie: { idmpauth: 'true@passport.migu.cn' },
             headers: {

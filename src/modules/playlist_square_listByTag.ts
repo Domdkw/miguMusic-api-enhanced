@@ -36,7 +36,7 @@ export type SquareListByTagResponse = ApiResponse<SquareListByTagData>;
  * @returns
  */
 export const getSquareListByTag = async (tagId: string, page: number): Promise<SquareListByTagResponse> => {
-    const res = await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/v1.0/template/musiclistplaza-listbytag?templateVersion=1&tagId=${tagId}&pageNumber=${page}`);
+    const res = await h5fetch(`c_31/template/musiclistplaza-listbytag?templateVersion=1&tagId=${tagId}&pageNumber=${page}`);
     res.data.contentItemList = res?.data?.contentItemList?.itemList?.reduce((acc: Record<string, any>[], item: Record<string, any>) => {
         if (!item.actionUrl || !item.actionUrl.includes('song-list-info')) {
             return acc;

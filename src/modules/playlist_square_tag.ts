@@ -26,11 +26,11 @@ export type SquareTagResponse = ApiResponse<SquareTagData>;
  * @returns
  */
 export const getSquareTag = async (needMoreTag: boolean = true): Promise<SquareTagResponse> => {
-    const baseTag = await h5fetch(`https://app.c.nf.migu.cn/bmw/playlist-square/tab/v1.0`);
+    const baseTag = await h5fetch(`c_b/playlist-square/tab/v1.0`);
     if (!needMoreTag) {
         return baseTag;
     }
-    const moreTag = await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/v1.0/template/musiclistplaza-taglist/release`);
+    const moreTag = await h5fetch(`c_31/template/musiclistplaza-taglist/release`);
     baseTag.data.moreTag = moreTag.data.map((item: Record<string, any>) => {
         const title = item?.header?.title;
         const tagList = item?.content.map((it: Record<string, any>) => ({

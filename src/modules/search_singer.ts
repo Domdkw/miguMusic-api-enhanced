@@ -36,7 +36,7 @@ interface SearchSinger {
 export type SearchSingerResponse = ApiResponse<SearchResultData<{ singer: SearchSinger }>>;
 
 export const searchSinger = async (text: string, page: number = 1): Promise<SearchSingerResponse> => {
-    return await h5fetch('https://app.c.nf.migu.cn/bmw/search/singer/v2.0', {
+    return await h5fetch('c_b/search/singer/v2.0', {
         params: {
             pageNo: page,
             text,

@@ -11,7 +11,7 @@ export const getUserSongPage = async (userId?: string, videoUserId?: string) => 
         return {data: { error: 'userId or videoUserId is required' }}
     }
 
-    return await h5fetch(`https://app.c.nf.migu.cn/user/api/my-page-music/v1.0`
+    return await h5fetch(`c_u/api/my-page-music/v1.0`
         ,{
             params: { userId, videoUserId },
             headers: {"channel": "0146931"}

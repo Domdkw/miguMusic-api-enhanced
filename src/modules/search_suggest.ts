@@ -18,7 +18,7 @@ interface SearchSuggestItem {
 export type SearchSuggestResponse = ApiResponse<SearchResultData<SearchSuggestItem>>;
 
 export const searchSuggest = async (text: string): Promise<SearchSuggestResponse> => {
-    return await h5fetch('https://app.c.nf.migu.cn/bmw/search/suggest/v1.0', {
+    return await h5fetch('c_b/search/suggest/v1.0', {
         params: {
             text,
         }

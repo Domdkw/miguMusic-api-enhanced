@@ -10,7 +10,7 @@ export const getLyric = async (contentId: string, type:string = 'lrc') => {
     const types = type.split(',');
     if(types.length === 0) return {error:'types is empty!', success:false};
 
-    const res = await _fetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/content/resourceinfo.do?resourceId=${contentId}&resourceType=2`);
+    const res = await _fetch(`u_21/content/resourceinfo.do?resourceId=${contentId}&resourceType=2`);
     const code = res.data.code.toString() || '';
     const data = res.data.resource[0] || {};
 

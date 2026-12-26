@@ -10,7 +10,7 @@ export const addEpicComment = async (
     commentId: string,
     pacmtoken: string,
 ) => {
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/user/api/comment/add-recommend/v1.0`
+    const { data, cookies } = await ckfetch(`c_u/api/comment/add-recommend/v1.0`
         ,{
             method: 'POST',
             body: JSON.stringify({ commentId }),

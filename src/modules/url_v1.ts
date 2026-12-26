@@ -39,7 +39,7 @@ export async function getUrlV1(
             };
 
     return await h5fetch(
-        `https://app.c.vip.migu.cn/MIGUM3.0/strategy/pc/listen/v1.0`,
+        `cv_s_p/listen/v1.0`,
         {
             params,
             headers: {

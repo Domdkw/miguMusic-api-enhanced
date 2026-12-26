@@ -7,7 +7,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 电台推荐列表和新的pacmtoken
  */
 export const getRadioRecommendAll = async (pacmtoken = '') => {
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/bmw/page-data/music-radio/v1.0?templateVersion=1`, {
+    const { data, cookies } = await ckfetch(`c_b/page-data/music-radio/v1.0?templateVersion=1`, {
         cookie: pacmtoken ? { pacmtoken } : undefined,
     });
 

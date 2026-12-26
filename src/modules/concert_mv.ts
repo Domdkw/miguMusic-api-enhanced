@@ -6,5 +6,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 
  */
 export const getConcertRecommendMv = async (concertId: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/v1.0/liveshow/query-mv-detail?concertId=${concertId}`);
+    return await h5fetch(`c_21/liveshow/query-mv-detail?concertId=${concertId}`);
 };

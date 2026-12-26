@@ -17,7 +17,9 @@ const client = axios.create({
 
 const HOST_MAP = {
     c: 'app.c.nf.migu.cn',
+    cv: 'app.c.vip.migu.cn',
     u: 'app.u.nf.migu.cn',
+    p: 'passport.migu.cn',
     _b: '/bmw',
     _21: '/MIGUM2.0/v1.0',
     _22: '/MIGUM2.0/v2.0',
@@ -34,7 +36,10 @@ const parseMGHost = (url: string): string => {
     if (url.startsWith('http://')) h_x = 6;
     if (h_x !== 0) return url;
     p_x = url.indexOf('/', h_x);
-    const alias = url.slice(h_x, p_x).split('_').map((it) => HOST_MAP[it as keyof typeof HOST_MAP] || '');
+    const alias = url.slice(h_x, p_x).split('_');
+    for (let i = 0; i < alias.length; i++) {
+        alias[i] = HOST_MAP[((i === 0 ? '' : '_') + alias[i]) as keyof typeof HOST_MAP] || '';
+    }
     return 'https://' + alias.join('') + url.slice(p_x);
 }
 
@@ -109,7 +114,7 @@ export const ckfetch = async (
         }
     }
     if (cookieHeader)  newHeaders['Cookie'] = cookieHeader;
-    
+
     url = parseMGHost(url);
     const response = await _fetch(url, { ...init, headers: newHeaders });
 

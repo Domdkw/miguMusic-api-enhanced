@@ -8,7 +8,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 用户收藏列表和新的pacmtoken
  */
 export const getUserCollectList = async (pacmtoken: string, page: number = 1, size: number = 20) => {
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/user/h5/user/collection/v1.0?pageNo=${page}&type=1&OPType=03&pageSize=${size}&resourceType=2021`, {
+    const { data, cookies } = await ckfetch(`c_u/h5_u/collection/v1.0?pageNo=${page}&type=1&OPType=03&pageSize=${size}&resourceType=2021`, {
         cookie: { pacmtoken },
     });
 

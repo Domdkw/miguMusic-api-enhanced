@@ -64,7 +64,7 @@ export const loginNP = {
 
         const form = URLParams($);
 
-        const data = await h5fetch(`https://passport.migu.cn/authn`, {
+        const data = await h5fetch(`p/authn`, {
             method: 'POST',
             body: form,
             headers: {

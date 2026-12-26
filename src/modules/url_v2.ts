@@ -21,7 +21,7 @@ export const getUrlV2 = async (contentId: string, copyrightId: string, toneFlag:
     };
 
     const buf = await h5fetch(
-        `https://app.c.nf.migu.cn/strategy/pc/listen/v2.0`,
+        `c_s_p/listen/v2.0`,
         {
             params: {
                 contentId,

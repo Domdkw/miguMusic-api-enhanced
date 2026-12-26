@@ -8,7 +8,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 短视频用户信息
  */
 export const getSVideoUserInfo = async (type: string, uid: string = '', videoUserId: string = '') => {
-    let url = 'https://app.c.nf.migu.cn/resource/video-user';
+    let url = 'c/resource/video-user';
     if (type === 'uid') {
         url += `/by-uid/v1.0?uid=${uid}`;
     } else if (type === 'videoUserId') {

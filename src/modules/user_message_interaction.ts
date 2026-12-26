@@ -14,7 +14,7 @@ export const getInteractionMsg = async (pacmtoken: string, type: string, page: n
         return {data:{success:false,error:'type must be fans or collection'},newPacmToken:undefined};
     }
     
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/MIGUM2.0/v2.0/user/interaction.do`, {
+    const { data, cookies } = await ckfetch(`u_22_u/interaction.do`, {
         cookie: { pacmtoken },
         params: { "type": type === 'fans' ? 2 : 1, pageNo: page, pageSize: size }
     });

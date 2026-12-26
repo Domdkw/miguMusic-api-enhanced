@@ -10,7 +10,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 用户通知列表和新的pacmtoken
  */
 export const getNoticeMsg = async (pacmtoken: string, page: number = 1, size: number = 10) => {
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/user/notifies.do`, {
+    const { data, cookies } = await ckfetch(`u_21_u/notifies.do`, {
         cookie: { pacmtoken },
         params: { pageNo: page, pageSize: size }
     });
