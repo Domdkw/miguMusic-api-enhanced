@@ -46,8 +46,8 @@ interface SearchAlbum {
 export type SearchAlbumResponse = ApiResponse<SearchResultData<{ dalbum: SearchAlbum }>>;
 
 export const searchAlbum = async (text: string, page: number = 1, typeOrder: number = 0): Promise<SearchAlbumResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/search/album/v1.0?pageNo=${page}&text=${text}&typeOrder=${typeOrder}`);
+    return await h5fetch(`c_b/search/album/v1.0?pageNo=${page}&text=${text}&typeOrder=${typeOrder}`);
 };
 export const searchAlbumPC = async (text: string, page: number = 1): Promise<ApiResponse<any>> => {
-    return await h5fetch(`https://app.u.nf.migu.cn/pc/bmw/album/search/v1.0?text=${text}&pageNo=${page}`);
+    return await h5fetch(`u_p_b/album/search/v1.0?text=${text}&pageNo=${page}`);
 };

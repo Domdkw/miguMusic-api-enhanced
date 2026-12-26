@@ -45,5 +45,5 @@ export type SquareRecommendResponse = ApiResponse<SquareRecommendData>;
  * @returns
  */
 export const getSquareRecommend = async (): Promise<SquareRecommendResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/playlist-square/recommend-playlist/v1.0?templateVersion=2`);
+    return await h5fetch(`c_b/playlist-square/recommend-playlist/v1.0?templateVersion=2`);
 };

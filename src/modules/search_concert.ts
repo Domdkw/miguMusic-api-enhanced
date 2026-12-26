@@ -39,5 +39,5 @@ interface SearchConcert {
 export type SearchConcertResponse = ApiResponse<SearchResultData<{ concert: SearchConcert }>>;
 
 export const searchConcert = async (text: string, page: number = 1): Promise<SearchConcertResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/search/concert/v1.0?pageNo=${page}&text=${text}`);
+    return await h5fetch(`c_b/search/concert/v1.0?pageNo=${page}&text=${text}`);
 };

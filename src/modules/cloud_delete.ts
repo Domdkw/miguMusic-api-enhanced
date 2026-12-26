@@ -22,7 +22,7 @@ export const deleteCloudMusic = async (pacmtoken: string, contentIds: string) =>
     }));
 
 
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/user/cloud/music/local/v1.0', {
+    const { data, cookies } = await ckfetch('c_u/cloud/music/local/v1.0', {
         method: 'DELETE',
         body: JSON.stringify(deleteSongInfos),
         cookie: { pacmtoken },

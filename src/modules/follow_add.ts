@@ -7,7 +7,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 关注结果和新的pacmtoken
  */
 export const addFollower = async (pacmtoken: string, singerId: string) => {
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/user/social/api/add-follow/v1.0`
+    const { data, cookies } = await ckfetch(`u_u/social/api/add-follow/v1.0`
         ,{params: {
             "followId": singerId,
             "type": "1"

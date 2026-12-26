@@ -13,5 +13,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 
  */
 export const getConcertDetail = async (concertId: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/v1.0/template/concert-detail/release?columnId=${concertId}&templateVersion=10`);
+    return await h5fetch(`c_31/template/concert-detail/release?columnId=${concertId}&templateVersion=10`);
 };

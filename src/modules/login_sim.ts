@@ -54,7 +54,7 @@ export const loginSim = {
 
         const form = URLParams($);
         
-        const sendbody = await h5fetch(`https://passport.migu.cn/api/simauth/send`, {
+        const sendbody = await h5fetch(`p/api/simauth/send`, {
             method: 'POST',
             body: form,
             headers: {
@@ -85,7 +85,7 @@ export const loginSim = {
 
         const form = URLParams($);
 
-        const querybody = await h5fetch(`https://passport.migu.cn/api/simauth/query`, {
+        const querybody = await h5fetch(`p/api/simauth/query`, {
             method: 'POST',
             body: form,
             headers: {

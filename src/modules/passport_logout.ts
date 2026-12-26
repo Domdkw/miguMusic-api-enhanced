@@ -6,7 +6,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 退出登录结果
  */
 export const logout = async (pacmtoken: string) => {
-    const { data } = await ckfetch(`https://c.musicapp.migu.cn/mgateway/api/clearPacMtoken`, {
+    const { data } = await ckfetch(`c/mgateway/api/clearPacMtoken`, {
         cookie: { pacmtoken },
     });
 

@@ -6,5 +6,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 视频播放次数列表
  */
 export const getVrbtOpNum = async (contentIds: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/vrbt/opnum/v1.0?resourceType=M&contentIds=${contentIds}`);
+    return await h5fetch(`c/resource/vrbt/opnum/v1.0?resourceType=M&contentIds=${contentIds}`);
 };

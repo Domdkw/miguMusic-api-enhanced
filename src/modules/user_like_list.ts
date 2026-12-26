@@ -10,7 +10,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 我喜欢列表
  */
 export const getUserLikeList = async (playlistId: string, page: number, size: number, pacmtoken: string = '', userId: string = '') => {
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/resource/h5/my/playlist/song/v1.0', {
+    const { data, cookies } = await ckfetch('c/resource/h5/my/playlist/song/v1.0', {
         cookie: { pacmtoken: pacmtoken || '' },
         headers: { uid: userId || '' },
         params: {

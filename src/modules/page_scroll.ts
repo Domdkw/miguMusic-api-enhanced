@@ -9,7 +9,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 列表
  */
 export const getPageScroll = async (dataId: string, page: number = 1, size: number = 20, styleCode?: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/page-view-datasource/v1.0`
+    return await h5fetch(`c_b/page-view-datasource/v1.0`
         ,{
             params: {
                 dataId,

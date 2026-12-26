@@ -58,7 +58,7 @@ const getSTToken = async(uniToken: string): Promise<{token: string, msisdn: stri
         'isFirst': 1,
     }
     
-    const data = await h5fetch('https://passport.migu.cn/authn/uniTokenValidate', {
+    const data = await h5fetch('p/authn/uniTokenValidate', {
         method: 'POST',
         body: $,
         headers: {

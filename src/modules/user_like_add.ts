@@ -8,7 +8,7 @@ import { ckfetch } from '../utils/h5fetch';
  */
 export const likeSong = async (pacmtoken: string, contentIds: string) => {
     const contentIdsList = contentIds.split(',');
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/pc/user/api/add-music-list-song/v1.0`, {
+    const { data, cookies } = await ckfetch(`c_p_u/api/add-music-list-song/v1.0`, {
         method: 'POST',
         cookie: { pacmtoken },
         body: JSON.stringify({

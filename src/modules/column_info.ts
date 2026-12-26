@@ -6,5 +6,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 
  */
 export const getColumnInfo = async (columnId: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/column/column-info/h5/v2.0?columnId=${columnId}`);
+    return await h5fetch(`c/column/column-info/h5/v2.0?columnId=${columnId}`);
 };

@@ -15,6 +15,34 @@ const client = axios.create({
     }
 });
 
+const HOST_MAP = {
+    c: 'app.c.nf.migu.cn',
+    cv: 'app.c.vip.migu.cn',
+    u: 'app.u.nf.migu.cn',
+    p: 'passport.migu.cn',
+    _b: '/bmw',
+    _21: '/MIGUM2.0/v1.0',
+    _22: '/MIGUM2.0/v2.0',
+    _31: '/MIGUM3.0/v1.0',
+    _3: '/MIGUM3.0',
+    _2: '/MIGUM2.0',
+    _s: '/strategy',
+    _p: '/pc',
+    _u: '/user',
+} as const
+const parseMGHost = (url: string): string => {
+    let h_x = 0, p_x = 0; // http, path
+    if (url.startsWith('https://')) h_x = 7;
+    if (url.startsWith('http://')) h_x = 6;
+    if (h_x !== 0) return url;
+    p_x = url.indexOf('/', h_x);
+    const alias = url.slice(h_x, p_x).split('_');
+    for (let i = 0; i < alias.length; i++) {
+        alias[i] = HOST_MAP[((i === 0 ? '' : '_') + alias[i]) as keyof typeof HOST_MAP] || '';
+    }
+    return 'https://' + alias.join('') + url.slice(p_x);
+}
+
 // 内部请求函数
 export const _fetch = async (url: string, init?: H5FetchInit & AxiosRequestConfig) => {
     const method = (init?.method || 'GET').toUpperCase();
@@ -55,6 +83,7 @@ export const _fetch = async (url: string, init?: H5FetchInit & AxiosRequestConfi
 
 // fetch API 兼容层,只返回 body
 export const h5fetch = async (url: string, init?: H5FetchInit & AxiosRequestConfig):  Promise<any> => {
+    url = parseMGHost(url);
     const response = await _fetch(url, init);
     return response.data;
 };
@@ -86,6 +115,7 @@ export const ckfetch = async (
     }
     if (cookieHeader)  newHeaders['Cookie'] = cookieHeader;
 
+    url = parseMGHost(url);
     const response = await _fetch(url, { ...init, headers: newHeaders });
 
     const cookies: Record<string, string> = {};

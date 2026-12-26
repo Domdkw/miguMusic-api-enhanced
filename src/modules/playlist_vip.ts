@@ -28,5 +28,5 @@ export type VipPlaylistResponse = ApiResponse<VipPlaylistItem[]>;
  * @returns
  */
 export const getVipPlaylist = async (size: number = 10): Promise<VipPlaylistResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/vip-exclusive/auditions-list/v1.0?pageSize=${size}`);
+    return await h5fetch(`c_b/vip-exclusive/auditions-list/v1.0?pageSize=${size}`);
 };

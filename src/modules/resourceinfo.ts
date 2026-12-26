@@ -10,5 +10,5 @@ export const getResourceInfo = async (resourceIds: string = '', copyrightIds: st
     copyrightIds = copyrightIds.replace(/,/g, '|');
     // origin: |
     // replace: ,
-    return await h5fetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/content/resourceinfo.do?resourceId=${resourceIds}&copyrightId=${copyrightIds}&resourceType=${resourceType}`);
+    return await h5fetch(`u_21/content/resourceinfo.do?resourceId=${resourceIds}&copyrightId=${copyrightIds}&resourceType=${resourceType}`);
 };

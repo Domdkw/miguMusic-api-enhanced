@@ -7,5 +7,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 用户短视频列表
  */
 export const getSVideoUserContent = async (videoUserId: string, nextPageId: string = '') => {
-    return await h5fetch(`https://app.c.nf.migu.cn/user/i/user-content-list/v1.0?nextPageId=${nextPageId}&videoUserId=${videoUserId}`);
+    return await h5fetch(`c_u/i_u-content-list/v1.0?nextPageId=${nextPageId}&videoUserId=${videoUserId}`);
 };

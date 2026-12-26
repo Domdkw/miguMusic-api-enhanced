@@ -43,7 +43,7 @@ export type SearchCrbtResponse = ApiResponse<{
 }>;
 
 export const searchCrbt = async (text: string, page: number = 1): Promise<SearchCrbtResponse> => {
-    const res = await h5fetch('https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/tone_search_all.do',
+    const res = await h5fetch('c_21/content/tone_search_all.do',
         {
             params: {
                 pageNo: page,
@@ -60,7 +60,7 @@ export const searchCrbt = async (text: string, page: number = 1): Promise<Search
             "img": "",
             "nameSpelling": ""
         }));
-        return { song: {
+        return { crbt: {
             "resourceType": rbt.resourceType,
             "contentId": rbt.contentId,
             "songId": rbt.songId,

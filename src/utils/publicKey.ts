@@ -1,6 +1,6 @@
 import { h5fetch } from "./h5fetch";
 const getPublicKey = async() => {
-    const data = await h5fetch('https://passport.migu.cn/password/publickey'
+    const data = await h5fetch('p/password/publickey'
         ,{
             method:'POST',
         }

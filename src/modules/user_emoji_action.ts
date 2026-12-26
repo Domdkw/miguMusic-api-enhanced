@@ -12,7 +12,7 @@ export const emojiAction = async (pacmtoken: string, contentId: string, emojiId:
     if(action !== 'add' && action !== 'cancel') {
         return { data:{success: false, error: 'action必须是add或cancel'}, newPacmToken: ''};
     }
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/user/api/resource-react-emoji/add-cancel/v1.0`, {
+    const { data, cookies } = await ckfetch(`c_u/api/resource-react-emoji/add-cancel/v1.0`, {
         method: 'POST',
         cookie: { pacmtoken },
         body: JSON.stringify({
