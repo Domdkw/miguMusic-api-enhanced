@@ -46,7 +46,7 @@ export const searchCrbt = async (text: string, page: number = 1): Promise<Search
     const res = await h5fetch('https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/tone_search_all.do',
         {
             params: {
-                pageNo: page ?? 1,
+                pageNo: page,
                 text: text,
             }
         }
