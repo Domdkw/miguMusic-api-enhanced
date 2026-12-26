@@ -39,6 +39,7 @@ import { getUserLikeList } from '../modules/user_like_list';
 import { addEpicComment } from "../modules/comment_epic_add";
 import { deleteEpicComment } from "../modules/comment_epic_del";
 import { getUserCuratedPlaylist } from "../modules/user_playlistCurated";
+import { addComment } from "../modules/comment_add";
 
 export default function (app: Hono) {
     app.get('/user/badge', async (c) => {
@@ -330,6 +331,17 @@ export default function (app: Hono) {
             c.req.query('type') ?? '',
             Number(c.req.query('page') ?? '1'),
             Number(c.req.query('size') ?? '10')
+        );
+        return c.json({ success: true, ...data, pacmtoken: newPacmToken });
+    });
+
+    app.get('/user/comment/add', async (c) => {
+        const {data, newPacmToken} = await addComment(
+            c.req.query('pacmtoken') ?? '',
+            c.req.query('text') ?? '',
+            c.req.query('resourceId') ?? '',
+            c.req.query('resourceType') ?? '',
+            c.req.query('targetCommentId') ?? '',
         );
         return c.json({ success: true, ...data, pacmtoken: newPacmToken });
     });
