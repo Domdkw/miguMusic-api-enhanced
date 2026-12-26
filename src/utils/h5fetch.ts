@@ -78,6 +78,7 @@ export const _fetch = async (url: string, init?: H5FetchInit & AxiosRequestConfi
 
 // fetch API 兼容层,只返回 body
 export const h5fetch = async (url: string, init?: H5FetchInit & AxiosRequestConfig):  Promise<any> => {
+    url = parseMGHost(url);
     const response = await _fetch(url, init);
     return response.data;
 };
@@ -108,7 +109,8 @@ export const ckfetch = async (
         }
     }
     if (cookieHeader)  newHeaders['Cookie'] = cookieHeader;
-
+    
+    url = parseMGHost(url);
     const response = await _fetch(url, { ...init, headers: newHeaders });
 
     const cookies: Record<string, string> = {};
