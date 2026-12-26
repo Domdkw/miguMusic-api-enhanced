@@ -38,6 +38,7 @@ import { getUserOrdered } from '../modules/user_ordered';
 import { getUserLikeList } from '../modules/user_like_list';
 import { addEpicComment } from "../modules/comment_epic_add";
 import { deleteEpicComment } from "../modules/comment_epic_del";
+import { getUserCuratedPlaylist } from "../modules/user_playlistCurated";
 
 export default function (app: Hono) {
     app.get('/user/badge', async (c) => {
@@ -359,6 +360,11 @@ export default function (app: Hono) {
 
     app.get('/user/ordered', async (c) => {
         const {data, newPacmToken} = await getUserOrdered(c.req.query('pacmtoken') ?? '');
+        return c.json({ success: true, ...data, pacmtoken: newPacmToken });
+    });
+
+    app.get('/user/curatedPlaylist', async (c) => {
+        const {data, newPacmToken} = await getUserCuratedPlaylist(c.req.query('pacmtoken') ?? '');
         return c.json({ success: true, ...data, pacmtoken: newPacmToken });
     });
 }
