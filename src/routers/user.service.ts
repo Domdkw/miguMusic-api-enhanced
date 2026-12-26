@@ -175,15 +175,6 @@ export default function (app: Hono) {
         return c.json({ success: true, ...data, pacmtoken: newPacmToken });
     });
 
-    app.get('/user/follow/isFollow', async (c) => {
-        const {data, newPacmToken} = await isFollowAuthor(
-            c.req.query('pacmtoken') ?? '',
-            c.req.query('authorIdss') ?? '',
-            c.req.query('authorType') ?? 'singer'
-        );
-        return c.json({ success: true, ...data, pacmtoken: newPacmToken });
-    });
-
     app.get('/user/profile', async (c) => 
         c.json({ success: true, ...(await getUserHeader(c.req.query('userId') ?? ''))})
     );
@@ -194,6 +185,15 @@ export default function (app: Hono) {
             c.req.query('videoUserId') ?? ''
         ))})
     );
+
+    app.get('/user/follow/isFollow', async (c) => {
+        const {data, newPacmToken} = await isFollowAuthor(
+            c.req.query('pacmtoken') ?? '',
+            c.req.query('authorIds') ?? '',
+            c.req.query('authorType') ?? 'singer'
+        );
+        return c.json({ success: true, ...data, pacmtoken: newPacmToken });
+    });
 
     app.get('/user/follow/following', async (c) => {
         const data = await getFollowingList(

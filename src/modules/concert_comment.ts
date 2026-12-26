@@ -8,5 +8,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 
  */
 export const getConcertComment = async (concertId: string, page: number = 1, size: number = 20) => {
-    return await h5fetch(`https://b.musicapp.migu.cn_21/danmaku/danmakuHisListPage.do?page=${page}&pageSize=${size}&resourceId=${concertId}`);
+    return await h5fetch(`c_21/danmaku/danmakuHisListPage.do?page=${page}&pageSize=${size}&resourceId=${concertId}`);
 };

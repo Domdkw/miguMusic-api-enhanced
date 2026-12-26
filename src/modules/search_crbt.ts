@@ -60,7 +60,7 @@ export const searchCrbt = async (text: string, page: number = 1): Promise<Search
             "img": "",
             "nameSpelling": ""
         }));
-        return { song: {
+        return { crbt: {
             "resourceType": rbt.resourceType,
             "contentId": rbt.contentId,
             "songId": rbt.songId,
