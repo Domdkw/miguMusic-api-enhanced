@@ -13,7 +13,7 @@ import { changeQuality } from "../utils/quality";
 export const getListenDoUrl = async (contentId: string, toneFlag: string = 'PQ', resourceType: string = '2', copyrightId: string = '0', requestResType?: string): Promise<string> => {
     const resType = requestResType ?? resourceType;
     return await _fetch(
-        'https://app.pd.nf.migu.cn/MIGUM2.0/v1.0/content/sub/listenSong.do'
+        'c_21/content/sub/listenSong.do'
         ,{
             method: 'HEAD',
             maxRedirects: 0,

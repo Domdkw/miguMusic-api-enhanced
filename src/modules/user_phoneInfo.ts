@@ -6,7 +6,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 用户完整手机号，彩铃信息和新的pacmtoken
  */
 export const getUserPhoneInfo = async (pacmtoken: string) => {
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/MIGUM2.0/v1.0/tone/isrbtuser.do', {
+    const { data, cookies } = await ckfetch('c_21/tone/isrbtuser.do', {
         cookie: { pacmtoken },
         headers: {
             "channel": "0146921",

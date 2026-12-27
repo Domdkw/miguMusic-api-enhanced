@@ -45,7 +45,7 @@ export const loginPhone = {
 
         const query = URLParams($);
 
-        const data = await h5fetch(`https://passport.migu.cn/login/dynamicpassword?${query}`, {
+        const data = await h5fetch(`p/login/dynamicpassword?${query}`, {
             headers: {
                 'Host': 'passport.migu.cn',
                 'Referer': 'https://passport.migu.cn/login',
@@ -94,7 +94,7 @@ export const loginPhone = {
 
         const form = URLParams($);
 
-        const data = await h5fetch(`https://passport.migu.cn/authn/dynamicpassword`, {
+        const data = await h5fetch(`p/authn/dynamicpassword`, {
             method: 'POST',
             body: form,
             headers: {

@@ -8,7 +8,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 分享信息 (url)
  */
 export const shareVideo = async (resourceType: string, contentId: string, userId?: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/share-info/v2.0`
+    return await h5fetch(`c/resource/share-info/v2.0`
         ,{params:{
             "appId": "music",
             contentId,

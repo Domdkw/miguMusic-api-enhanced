@@ -20,7 +20,7 @@ export const getMvHls = async (
     needHttps: boolean = true,
 ) => {
     return await h5fetch(
-        'https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/mvplayinfo.do', {
+        'c_21/content/mvplayinfo.do', {
         method: 'GET',
         params: {
             format,

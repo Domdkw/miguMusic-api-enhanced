@@ -10,5 +10,5 @@ export const getSVideoInfo = async (contentIds: string) => {
     contentIdList.map((item) => {
         return '6000,' + item;
     }).join('|');
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/video-info/by-id/v1.0?requestParams=${contentIdList}`);
+    return await h5fetch(`c/resource/video-info/by-id/v1.0?requestParams=${contentIdList}`);
 };

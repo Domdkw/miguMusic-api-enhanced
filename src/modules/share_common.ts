@@ -10,7 +10,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 分享信息 (url)
  */
 export const shareCommon = async (resourceType: string, contentId: string, contentName: string, targetUserName?: string, copyrightId?: string) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/MIGUM2.0/v1.0/content/shareInfo.do`
+    return await h5fetch(`c_21/content/shareInfo.do`
         ,{params: {
             "appId": "music",
             resourceType,

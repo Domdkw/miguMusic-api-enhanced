@@ -6,7 +6,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 今日推荐列表和新的pacmtoken
  */
 export const getTodayRecommend = async (pacmtoken: string) => {
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/pc/v1.0/template/todayRecommendList/release?actionId=1&index=1&templateVersion=5', {
+    const { data, cookies } = await ckfetch('c_21/template/todayRecommendList/release?actionId=1&index=1&templateVersion=5', {
         cookie: { pacmtoken },
     });
 

@@ -7,7 +7,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 删除结果，包含新pacmtoken
  */
 export const deleteComment = async (pacmtoken: string, commentId: string) => {
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/user/delComment.do`
+    const { data, cookies } = await ckfetch(`u_21_u/delComment.do`
         ,{
             method: 'GET',
             params: {resourceId: commentId, hasAudited: "false"},

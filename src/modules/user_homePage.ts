@@ -6,7 +6,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 用户主页信息和新的pacmtoken
  */
 export const getUserHomePage = async (pacmtoken: string) => {
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/pc/user/home-page/v2.0', {
+    const { data, cookies } = await ckfetch('c_p_u/home-page/v2.0', {
         cookie: { pacmtoken },
     });
 

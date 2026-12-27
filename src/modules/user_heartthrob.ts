@@ -10,7 +10,7 @@ export const getUserHeartthrob = async (pacmtoken: string, songId: string) => {
     // 原版未处理登录状态，这里添加处理
     if(!pacmtoken) return { data: {success: false,code: "290001",info: "请先登录"}, newPacmToken: '' };
     
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/MIGUM3.0/resource-dataloader/recommend-song-listen/v1.0', {
+    const { data, cookies } = await ckfetch('c_3/resource-dataloader/recommend-song-listen/v1.0', {
         cookie: { pacmtoken },
         params: { "songId": songId }
     });

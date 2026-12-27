@@ -42,7 +42,7 @@ export const getCloudUploadUrl = async (pacmtoken: string, file: File) => {
     }
     const hash = await getHash(file), size = file.size;
 
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/MIGUM3.0/user/cloud/meta/upload/v1.0', {
+    const { data, cookies } = await ckfetch('c_3_u/cloud/meta/upload/v1.0', {
         method: 'POST',
         body: JSON.stringify([{
             "contentId": hash,

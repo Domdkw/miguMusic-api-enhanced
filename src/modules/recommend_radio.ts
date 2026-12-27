@@ -10,7 +10,7 @@ export const getRadioRecommend = async (type: number = 1) => {
     if (type !== 1 && type !== 2) {
         return {error: 'type must be 1 or 2'};
     }
-    return await h5fetch(`https://app.c.nf.migu.cn/pc/column/music-radio/recommend/song/v2.0?remain=0&actionId=1&type=${type}`
+    return await h5fetch(`c_p/column/music-radio/recommend/song/v2.0?remain=0&actionId=1&type=${type}`
         ,{
             method: 'GET',
             headers: {

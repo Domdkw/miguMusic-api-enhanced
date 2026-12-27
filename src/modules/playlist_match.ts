@@ -52,7 +52,7 @@ interface MatchPlaylistData {
 export type MatchPlaylistResponse = ApiResponse<MatchPlaylistData>;
 
 export const matchPlaylist = async (url: string): Promise<MatchPlaylistResponse> => {
-    return await h5fetch('https://c.musicapp.migu.cn/v1.0/content/get-import-songList', {
+    return await h5fetch('c_21/content/get-import-songList', {
         params: {
             url,
         },

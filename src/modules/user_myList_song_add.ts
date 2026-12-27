@@ -12,7 +12,7 @@ export const addSongToMyList = async (pacmtoken: string, playlistId: string, con
         "id": playlistId,
         "contentIds": contentIds.split(',')
     };
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/pc/user/api/add-music-list-song/v1.0`, {
+    const { data, cookies } = await ckfetch(`c_p_u/api/add-music-list-song/v1.0`, {
         method: 'POST',
         cookie: { pacmtoken },
         body: JSON.stringify(body),

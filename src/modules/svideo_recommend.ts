@@ -6,7 +6,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 短视频用户推荐
  */
 export const getSVideoRecommend = async (pacmtoken: string) => {
-    const { data, cookies } = await ckfetch('https://app.c.nf.migu.cn/resource-dataloader/recommend-video/v2.0', {
+    const { data, cookies } = await ckfetch('c/resource-dataloader/recommend-video/v2.0', {
         method: 'GET',
         cookie: { pacmtoken },
         params: {

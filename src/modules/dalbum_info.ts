@@ -61,5 +61,5 @@ export type DAlbumInfoResponse = ApiResponse<DAlbumInfo>;
  * @return
  */
 export const getDAlbumInfo = async (dAlbumId: string): Promise<DAlbumInfoResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/resource/dalbum/v2.0?dAlbumId=${dAlbumId}`);
+    return await h5fetch(`c_3/resource/dalbum/v2.0?dAlbumId=${dAlbumId}`);
 };

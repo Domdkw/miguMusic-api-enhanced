@@ -26,5 +26,5 @@ interface SingerTabListData {
 export type SearchSingerTabListResponse = ApiResponse<SingerTabListData>;
 
 export const getSearchSingerTabList = async (tab: string = ''): Promise<SearchSingerTabListResponse> => {
-    return await h5fetch(`https://app.u.nf.migu.cn/MIGUM3.0/bmw/singer-index/list/v1.0?tab=${tab}&templateVersion=3`);
+    return await h5fetch(`u_b/singer-index/list/v1.0?tab=${tab}&templateVersion=3`);
 };

@@ -10,7 +10,7 @@ export const getSceneRecommend = async (scene: string = 'TODAY_RECOMMEND', size:
     }else{
         return {error:'scene参数错误 PRIVATE_FM 或 TODAY_RECOMMEND'};
     }
-    return await h5fetch(`https://app.c.nf.migu.cn/pc/resource-dataloader/recommend-song/v1.0?${params}`
+    return await h5fetch(`c/resource-dataloader/recommend-song/v1.0?${params}`
         ,{
             headers: {
                 "deviceId": getDeviceId()

@@ -10,5 +10,5 @@ import { h5fetch } from '../utils/h5fetch';
 export const getMvInfo = async (mvContentIds: string) => {
     //域与resourceinfo.ts不同
     mvContentIds = mvContentIds.replace(/,/g, '|');
-    return await h5fetch(`https://c.musicapp.migu.cn/MIGUM2.0/v1.0/content/resourceinfo.do?resourceId=${mvContentIds}&resourceType=D&needSimple=01`);
+    return await h5fetch(`c_21/content/resourceinfo.do?resourceId=${mvContentIds}&resourceType=D&needSimple=01`);
 };

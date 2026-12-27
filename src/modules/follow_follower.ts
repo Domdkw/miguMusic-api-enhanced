@@ -13,7 +13,7 @@ import type { Follower } from '../types/follow';
  * @returns 粉丝列表
  */
 export const getFollowerList = async (params: Follower.params) => {
-    if (params.type === 'music') return await h5fetch(`https://app.c.nf.migu.cn/MIGUM2.0/v1.0/user/follower.do`
+    if (params.type === 'music') return await h5fetch(`c_21_u/follower.do`
         ,{params: {
             pageNo: params.page || 1,
             pageSize: params.size || 20,
@@ -25,7 +25,7 @@ export const getFollowerList = async (params: Follower.params) => {
             success: false,
             error:'userId or videoUserId is required',
         };
-        return await h5fetch(`https://app.c.nf.migu.cn/user/i/social/fans-list/v1.0`
+        return await h5fetch(`c_u/i/social/fans-list/v1.0`
             ,{params: {
                 userId: params.userId,
                 videoUserId: params.videoUserId,

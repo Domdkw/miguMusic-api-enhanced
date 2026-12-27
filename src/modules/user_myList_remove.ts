@@ -7,7 +7,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 删除结果和新的pacmtoken
  */
 export const removeUserMyList = async (pacmtoken: string, playlistId: string) => {
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/pc/v1.0/user/deleteMusicList.do?channel=23&id=${playlistId}`, {
+    const { data, cookies } = await ckfetch(`c_21_u/deleteMusicList.do?channel=23&id=${playlistId}`, {
         cookie: { pacmtoken },
     });
 

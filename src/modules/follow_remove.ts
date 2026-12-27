@@ -7,7 +7,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 取消关注结果和新的pacmtoken
  */
 export const removeFollower = async (pacmtoken: string, singerId: string) => {
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/user/social/api/delete-follow/v1.0?followId=${singerId}`
+    const { data, cookies } = await ckfetch(`u_u/social/api/delete-follow/v1.0?followId=${singerId}`
         ,{cookie: { pacmtoken }}
     );
     return { data, newPacmToken: cookies.pacmtoken || '' };

@@ -42,5 +42,5 @@ interface AlbumInfo {
 export type AlbumInfoResponse = ApiResponse<AlbumInfo>;
 
 export const getAlbumInfo = async (albumId: string): Promise<AlbumInfoResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/MIGUM3.0/resource/album/v2.0?albumId=${albumId}`);
+    return await h5fetch(`c_3/resource/album/v2.0?albumId=${albumId}`);
 };

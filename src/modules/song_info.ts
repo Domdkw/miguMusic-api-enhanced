@@ -5,7 +5,7 @@ import { h5fetch } from '../utils/h5fetch';
  */
 export const getSongInfoByContentIds = async (contentIds: string) => {
     contentIds = contentIds.replace(/,/g, '|');
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/song/by-contentids/v2.0?contentId=${contentIds}`);
+    return await h5fetch(`c/resource/song/by-contentids/v2.0?contentId=${contentIds}`);
 };
 
 /** 通过songId获取歌曲详情
@@ -13,5 +13,5 @@ export const getSongInfoByContentIds = async (contentIds: string) => {
  */
 export const getSongInfoBySongIds = async (songId: string) => {
     songId = songId.replace(/,/g, '|');
-    return await h5fetch(`https://app.c.nf.migu.cn/resource/song/by-songids/v2.0?songId=${songId}`);
+    return await h5fetch(`c/resource/song/by-songids/v2.0?songId=${songId}`);
 };

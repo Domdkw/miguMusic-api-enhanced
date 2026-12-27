@@ -11,7 +11,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 主页面 + 子页面
  */
 export const getPageDataSource = async (body: object[]) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/page-datasource/v3.0`
+    return await h5fetch(`c_b/page-datasource/v3.0`
         ,{
             method: 'POST',
             body: JSON.stringify(body),

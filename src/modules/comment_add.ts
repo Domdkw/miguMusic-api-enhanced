@@ -11,7 +11,7 @@ import { ckfetch } from '../utils/h5fetch';
  */
 export const addComment = async (pacmtoken: string, text: string, resourceId: string, resourceType?: string, targetCommentId?: string) => {
     const { data, cookies } = await ckfetch(
-        "https://c.musicapp.migu.cn/h5-user-api/add/comment/v1.0",
+        "c/h5-user-api/add/comment/v1.0",
         {
             method: "GET",
             params: {

@@ -21,5 +21,5 @@ interface SearchHotTab {
 export type SearchHotResponse = ApiResponse<SearchHotTab[]>;
 
 export const getSearchHot = async (): Promise<SearchHotResponse> => {
-    return await h5fetch(`https://app.u.nf.migu.cn/bmw/hot-search/search-rank-list/v1.0`);
+    return await h5fetch(`u_b/hot-search/search-rank-list/v1.0`);
 };

@@ -11,7 +11,7 @@ interface SearchTicketData {
 export type SearchTicketResponse = ApiResponse<SearchTicketData>;
 
 export const searchTicket = async (text: string, page: number = 1): Promise<SearchTicketResponse> => {
-    return await h5fetch('https://app.c.nf.migu.cn/bmw/search/ticket/v1.0', {
+    return await h5fetch('c_b/search/ticket/v1.0', {
         params: {
             pageNo: page,
             text,

@@ -34,7 +34,7 @@ interface SearchVideo {
 export type SearchMvResponse = ApiResponse<SearchResultData<{ video: SearchVideo }>>;
 
 export const searchMv = async (text: string, page: number = 1, typeOrder: number = 0): Promise<SearchMvResponse> => {
-    return await h5fetch('https://app.c.nf.migu.cn/bmw/search/video/v1.0', {
+    return await h5fetch('c_b/search/video/v1.0', {
         params: {
             pageNo: page,
             text,

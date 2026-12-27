@@ -7,7 +7,7 @@ import type { ApiResponse } from '../types/api';
  * @returns 新碟上架列表/原始数据actionUrl
  */
 export const getNewCDList = async (raw = false): Promise<ApiResponse<any>> => {
-    const res = await h5fetch(`https://app.c.nf.migu.cn/MIGUM2.0/v1.0/template/get-new-cd-list-header`);
+    const res = await h5fetch('c_21/template/get-new-cd-list-header');
     if (raw) {
         return res;
     }

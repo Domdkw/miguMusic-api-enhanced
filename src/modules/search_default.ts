@@ -14,5 +14,5 @@ interface SearchDefaultData {
 export type SearchDefaultResponse = ApiResponse<SearchDefaultData>;
 
 export const getSearchDefault = async (): Promise<SearchDefaultResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/column/search/default-text/v3.0?resourceVersion=2`);
+    return await h5fetch(`c/column/search/default-text/v3.0?resourceVersion=2`);
 };

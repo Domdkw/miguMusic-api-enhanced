@@ -10,7 +10,7 @@ import { ckfetch } from '../utils/h5fetch';
  * @returns 用户收到的赞和新的pacmtoken
  */
 export const getThumbsMsg = async (pacmtoken: string, page: number = 1, size: number = 10) => {
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/user/thumbsDetail.do`, {
+    const { data, cookies } = await ckfetch(`u_21_u/thumbsDetail.do`, {
         cookie: { pacmtoken },
         params: { pageNo: page, pageSize: size }
     });

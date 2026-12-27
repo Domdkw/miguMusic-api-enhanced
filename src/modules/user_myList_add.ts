@@ -12,7 +12,7 @@ export const addUserMyList = async (pacmtoken: string, title: string) => {
         "channel": "23",
         "type": "self_build"
     };
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/pc/open/api/music-list/add/v2.0`, {
+    const { data, cookies } = await ckfetch(`c_p/open/api/music-list/add/v2.0`, {
         method: 'POST',
         cookie: { pacmtoken },
         body: JSON.stringify(body),

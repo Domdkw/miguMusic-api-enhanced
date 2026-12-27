@@ -7,7 +7,7 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns 关注列表
  */
 export const getFollowingVra = async (userId: string, page: number = 1) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/page-data/vrbt/follow-videouserlist/v2.0`
+    return await h5fetch(`c_b/page-data/vrbt/follow-videouserlist/v2.0`
         ,{params: {
             offset: page - 1,
             templateVersion: 1,

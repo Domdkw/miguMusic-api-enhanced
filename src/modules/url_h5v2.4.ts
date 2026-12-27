@@ -43,7 +43,7 @@ export async function getUrlH5V24(
     const resolvedToneFlag = isString ? toneFlag : (contentIdOrParams.toneFlag ?? 'PQ');
 
     const buf = await h5fetch(
-        "https://c.musicapp.migu.cn/strategy/listen-url/h5/v2.4",
+        "c_s/listen-url/h5/v2.4",
         {
             params: {
                 ...(contentId ? { contentId } : {}),

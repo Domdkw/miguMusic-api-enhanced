@@ -37,7 +37,7 @@ export const addUserCollect = async (pacmtoken: string, type: string, contentId:
         return {success: false,err:'未知type类型 -playlist或comment或album'};
     }
 
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/MIGUM2.0/v1.0/user/add_collection.do`
+    const { data, cookies } = await ckfetch(`u_21_u/add_collection.do`
         ,{ params: jsonParams, cookie: { pacmtoken } }
     );
 

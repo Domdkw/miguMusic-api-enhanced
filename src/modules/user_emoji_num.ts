@@ -18,7 +18,7 @@ export const getEmojiNum = async (pacmtoken: string, contentIds: string) => {
       "resourceType": "2"
     }))
     
-    const { data, cookies } = await ckfetch(`https://app.c.nf.migu.cn/user/api/resource-module/query/v1.0`, {
+    const { data, cookies } = await ckfetch(`c_u/api/resource-module/query/v1.0`, {
         method: 'POST',
         cookie: pacmtoken ? { pacmtoken } : undefined,
         body: JSON.stringify( {resourceModuleQueryParam} ),

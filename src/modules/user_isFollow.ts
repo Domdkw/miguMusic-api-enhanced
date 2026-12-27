@@ -19,7 +19,7 @@ export const isFollowAuthor = async (pacmtoken: string, authorIds: string, autho
             "authorType": authorType
         }
     })
-    const { data, cookies } = await ckfetch(`https://app.u.nf.migu.cn/user/i/social/is-follow-subscribe/v1.0`
+    const { data, cookies } = await ckfetch(`u_u/i/social/is-follow-subscribe/v1.0`
         ,{
             method: 'POST',
             cookie: { pacmtoken },

@@ -12,7 +12,7 @@ export const getFollowingList = async (userId: string, type: string, page: numbe
     if (!userId) return {success: false,error:'userId is required'};
     if (type!=='user'&&type!=='singer') return {success: false,error:'type is invalid'};
 
-    return await h5fetch(`https://app.c.nf.migu.cn/MIGUM2.0/v1.0/user/followingSingers.do`
+    return await h5fetch(`c_21_u/followingSingers.do`
         ,{params: {
             "pageNo": page,
             "pageSize": size,

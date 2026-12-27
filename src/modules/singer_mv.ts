@@ -6,5 +6,5 @@ import { h5fetch } from '../utils/h5fetch';
  * @returns mv列表页
  */
 export const getSingerMv = async (singerId: string, page?: number) => {
-    return await h5fetch(`https://app.c.nf.migu.cn/bmw/singer/video/v1.0?pageNo=${page || 1}&singerId=${singerId}`);
+    return await h5fetch(`c_b/singer/video/v1.0?pageNo=${page || 1}&singerId=${singerId}`);
 };

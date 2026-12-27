@@ -57,5 +57,5 @@ export type SquarePageResponse = ApiResponse<SquarePageData>;
  * @returns
  */
 export const getSquarePage = async (): Promise<SquarePageResponse> => {
-    return await h5fetch(`https://app.c.nf.migu.cn/pc/bmw/page-data/playlist-square-recommend/v1.0?templateVersion=2`);
+    return await h5fetch(`c_p_b/page-data/playlist-square-recommend/v1.0?templateVersion=2`);
 };
