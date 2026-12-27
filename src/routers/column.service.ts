@@ -30,12 +30,12 @@ export default function (app: Hono) {
     });
 
     app.get('/column/newSong', async (c) => {
-        const data = await getNewSongList();
+        const data = await getNewSongList(c.req.query('raw') === 'true');
         return c.json({ success: true, ...data });
     });
 
     app.get('/column/newCD', async (c) => {
-        const data = await getNewCDList();
+        const data = await getNewCDList(c.req.query('raw') === 'true');
         return c.json({ success: true, ...data });
     });
 
