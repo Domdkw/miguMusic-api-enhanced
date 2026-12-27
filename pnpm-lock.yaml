@@ -10,7 +10,7 @@ importers:
     dependencies:
       axios:
         specifier: ^1.13.5
-        version: 1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
+        version: 1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       crypto-js:
         specifier: ^4.2.0
         version: 4.2.0
@@ -20,7 +20,7 @@ importers:
         version: 4.20260702.1
       '@hono/node-server':
         specifier: ^2.0.10
-        version: 2.1.11(hono@4.13.21)
+        version: 2.1.11(hono@4.13.26)
       '@libsql/client':
         specifier: ^0.17.4
         version: 0.17.4
@@ -41,10 +41,10 @@ importers:
         version: 0.28.2
       hono:
         specifier: ^4.12.31
-        version: 4.13.21
+        version: 4.13.26
       hono-mem-cache:
         specifier: ^0.4.0
-        version: 0.4.0(hono@4.13.21)
+        version: 0.4.0(hono@4.13.26)
       pako:
         specifier: ^3.0.1
         version: 3.0.3
@@ -740,8 +740,8 @@ packages:
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
 
-  axios@1.21.1:
-    resolution: {integrity: sha512-6eI5Q/Y4u/Um9dDlsRoq5pY2rxnUTv+L4PpLitnbk/i4jb3MxLZ5CsN5Ih3IysbeRYK4pR+P7qfMsOQl9fwwFQ==}
+  axios@1.22.0:
+    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
 
   bundle-require@5.1.0:
     resolution: {integrity: sha512-3WrrOuZiyaaZPWiEt4G3+IffISVC9HYlWueJEBWED4ZH4aIAC2PnkdnuRrR94M+w6yGWn4AglWtJtBI8YqvgoA==}
@@ -958,8 +958,8 @@ packages:
     peerDependencies:
       hono: ^4.0.0
 
-  hono@4.13.21:
-    resolution: {integrity: sha512-h9UsguqfVk4kjUwLvQpHOmOaJpW10jz9lp8bvKUUa04wJG/fabKFBqXZ06D6LFaeKQZtUZRVeg0gfkTTEsX7Mw==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   https-proxy-agent@5.0.1:
@@ -1118,10 +1118,6 @@ packages:
 
   promise-limit@2.7.0:
     resolution: {integrity: sha512-7nJ6v5lnJsXwGprnGXga4wx6d1POjvi5Qmf1ivTRxTjH4Z/9Czja/UCMLVmB9N93GeWOU93XaFaEt6jbuoagNw==}
-
-  proxy-from-env@2.1.0:
-    resolution: {integrity: sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA==}
-    engines: {node: '>=10'}
 
   radix3@1.1.2:
     resolution: {integrity: sha512-b484I/7b8rDEdSDKckSSBA8knMpcdsXudlE/LNL639wFoHKwLbEkQFZHWEYwDC0wa0FKUcCY+GAF73Z7wxNVFA==}
@@ -1480,9 +1476,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.21)':
+  '@hono/node-server@2.1.11(hono@4.13.26)':
     dependencies:
-      hono: 4.13.21
+      hono: 4.13.26
 
   '@img/colour@1.1.0': {}
 
@@ -1817,12 +1813,11 @@ snapshots:
 
   asynckit@0.4.0: {}
 
-  axios@1.21.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
+  axios@1.22.0(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2):
     dependencies:
       follow-redirects: 1.16.3(debug@4.4.3(supports-color@10.2.2))
       form-data: 4.0.6
       https-proxy-agent: 5.0.1(supports-color@10.2.2)
-      proxy-from-env: 2.1.0
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -2031,12 +2026,12 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono-mem-cache@0.4.0(hono@4.13.21):
+  hono-mem-cache@0.4.0(hono@4.13.26):
     dependencies:
-      hono: 4.13.21
+      hono: 4.13.26
       lru-cache: 11.5.3
 
-  hono@4.13.21: {}
+  hono@4.13.26: {}
 
   https-proxy-agent@5.0.1(supports-color@10.2.2):
     dependencies:
@@ -2169,8 +2164,6 @@ snapshots:
       tsx: 4.23.15
 
   promise-limit@2.7.0: {}
-
-  proxy-from-env@2.1.0: {}
 
   radix3@1.1.2: {}
 
