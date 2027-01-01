@@ -1,4 +1,8 @@
 {
+  "name": "migu-api-enhanced",
+  "installCommand": "pnpm install",
   "buildCommand": "pnpm run build:edgeone",
+  "buildMachine": "standard",
+  "outputDirectory": "./dist-eo",
   "nodeVersion": "22.11.0"
 }
